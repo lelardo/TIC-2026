@@ -1,0 +1,180 @@
+[
+  {
+    "name": "age",
+    "label": "Edad",
+    "type": "integer",
+    "unit": "años"
+  },
+  {
+    "name": "sex",
+    "label": "Sexo registrado",
+    "type": "select",
+    "options": [
+      [
+        0,
+        "Femenino"
+      ],
+      [
+        1,
+        "Masculino"
+      ]
+    ]
+  },
+  {
+    "name": "cp",
+    "label": "Tipo de dolor torácico",
+    "type": "select",
+    "options": [
+      [
+        1,
+        "Angina típica"
+      ],
+      [
+        2,
+        "Angina atípica"
+      ],
+      [
+        3,
+        "Dolor no anginoso"
+      ],
+      [
+        4,
+        "Presentación asintomática"
+      ]
+    ]
+  },
+  {
+    "name": "trestbps",
+    "label": "Presión arterial sistólica en reposo",
+    "type": "integer",
+    "unit": "mmHg"
+  },
+  {
+    "name": "chol",
+    "label": "Colesterol sérico",
+    "type": "integer",
+    "unit": "mg/dl"
+  },
+  {
+    "name": "fbs",
+    "label": "Glucemia en ayunas",
+    "type": "select",
+    "options": [
+      [
+        0,
+        "No supera 120 mg/dl"
+      ],
+      [
+        1,
+        "Supera 120 mg/dl"
+      ]
+    ]
+  },
+  {
+    "name": "restecg",
+    "label": "Electrocardiograma en reposo",
+    "type": "select",
+    "options": [
+      [
+        0,
+        "Normal"
+      ],
+      [
+        1,
+        "Alteraciones ST-T"
+      ],
+      [
+        2,
+        "Hipertrofia ventricular izquierda probable o definida según Estes"
+      ]
+    ]
+  },
+  {
+    "name": "thalach",
+    "label": "Frecuencia cardíaca máxima durante el ejercicio",
+    "type": "integer",
+    "unit": "lpm"
+  },
+  {
+    "name": "exang",
+    "label": "Angina inducida por el ejercicio",
+    "type": "select",
+    "options": [
+      [
+        0,
+        "Ausente"
+      ],
+      [
+        1,
+        "Presente"
+      ]
+    ]
+  },
+  {
+    "name": "oldpeak",
+    "label": "Depresión del segmento ST respecto del reposo",
+    "type": "decimal",
+    "unit": "mm"
+  },
+  {
+    "name": "slope",
+    "label": "Pendiente del segmento ST en el máximo esfuerzo",
+    "type": "select",
+    "options": [
+      [
+        1,
+        "Ascendente"
+      ],
+      [
+        2,
+        "Plana"
+      ],
+      [
+        3,
+        "Descendente"
+      ]
+    ]
+  },
+  {
+    "name": "ca",
+    "label": "Vasos principales con calcio observado por fluoroscopia",
+    "type": "select",
+    "options": [
+      [
+        0,
+        "0"
+      ],
+      [
+        1,
+        "1"
+      ],
+      [
+        2,
+        "2"
+      ],
+      [
+        3,
+        "3"
+      ]
+    ]
+  },
+  {
+    "name": "thal",
+    "label": "Gammagrafía con talio durante el ejercicio",
+    "type": "select",
+    "options": [
+      [
+        3,
+        "Normal"
+      ],
+      [
+        6,
+        "Defecto fijo"
+      ],
+      [
+        7,
+        "Defecto reversible"
+      ]
+    ]
+  }
+]

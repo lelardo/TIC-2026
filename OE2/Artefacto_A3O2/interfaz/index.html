@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificación de enfermedad coronaria</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- Encabezado -->
+  <header class="page-header">
+    <div>
+      <h1>Clasificación de enfermedad coronaria</h1>
+      <p>Prototipo experimental de clasificación y explicación individual.</p>
+    </div>
+    <span id="service-status" class="service-status" role="status">Comprobando el asistente…</span>
+  </header>
+  <main class="workspace">
+    <!-- Formulario de entrada -->
+    <section class="entry-panel" aria-labelledby="entry-title">
+      <h2 id="entry-title">Datos del caso</h2>
+      <p class="section-note">Complete los trece campos. Puede utilizar coma o punto decimal, sin separadores de miles.</p>
+      <form id="patient-form">
+        <fieldset id="patient-fields" disabled>
+          <legend class="sr-only">Variables del paciente</legend>
+          <div id="fields" class="fields"></div>
+        </fieldset>
+        <p id="form-message" class="message" role="alert"></p>
+        <div class="actions">
+          <button id="submit" type="submit" disabled>Generar informe</button>
+          <button id="reset" type="reset" class="secondary">Limpiar</button>
+        </div>
+      </form>
+    </section>
+    <!-- Clasificación e informe -->
+    <section class="output-panel" aria-labelledby="result-title">
+      <h2 id="result-title">Resultado del modelo</h2>
+      <p id="classification" class="classification">Sin clasificación</p>
+      <p id="progress" class="section-note" role="status">Ingrese los datos para obtener la clasificación y su informe descriptivo.</p>
+      <div class="report-heading"><h2>Informe descriptivo</h2><span id="generation-status"></span></div>
+      <p id="report-error" class="message" role="alert"></p>
+      <div id="report" class="report" aria-live="polite" aria-busy="false">
+        <p class="placeholder">La explicación de las variables aparecerá aquí.</p>
+      </div>
+      <p class="scope-note">Prototipo de investigación. La clasificación y el informe requieren revisión médica y no constituyen un diagnóstico clínico validado.</p>
+    </section>
+  </main>
+</body>
+</html>

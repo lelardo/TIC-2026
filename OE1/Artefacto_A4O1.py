@@ -481,7 +481,7 @@ def exportar_lr(ruta, ganador, modelo, configuracion, metricas, X_referencia):
 
 titulo_bloque("BLOQUE 4: EXPORTACIÓN DE LA REGRESIÓN LOGÍSTICA SELECCIONADA")
 if modelo_seleccionado == "Regresión Logística":
-    ruta_artefacto_lr = Path(__file__).resolve().parent / "best_model_bundle_lr_aislamiento.joblib"
+    ruta_artefacto_lr = Path(__file__).resolve().parent / "bundle_LR.joblib"
     bundle_lr = exportar_lr(
         ruta_artefacto_lr, modelo_seleccionado, modelo_lineal,
         configuracion_entrenamiento_lr, resultados["Regresión Logística"],

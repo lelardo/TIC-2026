@@ -43,10 +43,10 @@ seleccionada y Qwen.
 
 | Actividad | Artefacto | Contenido | Estado |
 | --- | --- | --- | --- |
-| A1O2 | [Artefacto_A1O2.md](Artefacto_A1O2.md) | Prompt preliminar para generar reportes narrativos a partir de la predicción y las contribuciones SHAP. | 80 % · Pendiente de revisión y fundamentación metodológica y clínica. |
-| A2O2 | [Artefacto_A2O2.sh](Artefacto_A2O2.sh) | Script de instalación, despliegue y comprobación de comunicación con Ollama. | 80 % · Pendiente de adaptación y validación con Qwen. |
-| A3O2 | [Artefacto_A3O2](Artefacto_A3O2/) | Backend FastAPI de predicción, explicabilidad y generación de reportes; incluye su copia del prompt. | 80 % · Pendiente de adaptación al modelo final, revisión de SHAP e integración con Qwen. |
-| A4O2 | Sin artefacto publicado. | Desarrollo de la interfaz de usuario e integración del módulo. | 30 % · Alcance definido; la interfaz se construirá desde cero. |
+| A1O2 | [Artefacto_A1O2.md](OE2/Artefacto_A1O2.md) | Prompt V3 para comunicar la clasificación y las contribuciones SHAP mediante un informe narrativo. | Completado · 100 % · Pruebas y limitaciones documentadas. |
+| A2O2 | [Artefacto_A2O2.sh](OE2/Artefacto_A2O2.sh) | Script para instalar y ejecutar Qwen 2.5 Instruct 14B con Ollama en Linux; incluye tres consultas y medición de rendimiento. | Completado · 100 %. |
+| A3O2 | [Artefacto_A3O2](OE2/Artefacto_A3O2/) | Backend minimalista FastAPI que integra LR, SHAP y Qwen, con una interfaz visual preliminar. | Parcial · Implementado; requiere pruebas. |
+| A4O2 | Sin artefacto publicado. | Desarrollo de la interfaz de usuario e integración del módulo. | En desarrollo · Interfaz preliminar incluida en A3O2; desarrollo definitivo pendiente. |
 
 El backend contiene su plantilla en
 [app/llm/PROMPT.md](Artefacto_A3O2/app/llm/PROMPT.md). El endpoint
