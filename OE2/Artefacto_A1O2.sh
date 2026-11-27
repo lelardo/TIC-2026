@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# A2O2: Ollama local con Qwen 2.5 Instruct 14B y tres consultas de rendimiento.
+# A1O2: Ollama local con Qwen 2.5 Instruct 14B y tres consultas de rendimiento.
 # Referencias: https://docs.ollama.com/linux y https://docs.ollama.com/api/usage
 set -Eeuo pipefail
 

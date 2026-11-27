@@ -43,8 +43,8 @@ seleccionada y Qwen.
 
 | Actividad | Artefacto | Contenido | Estado |
 | --- | --- | --- | --- |
-| A1O2 | [Artefacto_A1O2.md](OE2/Artefacto_A1O2.md) | Prompt V3 para comunicar la clasificación y las contribuciones SHAP mediante un informe narrativo. | Completado · 100 % · Pruebas y limitaciones documentadas. |
-| A2O2 | [Artefacto_A2O2.sh](OE2/Artefacto_A2O2.sh) | Script para instalar y ejecutar Qwen 2.5 Instruct 14B con Ollama en Linux; incluye tres consultas y medición de rendimiento. | Completado · 100 %. |
+| A1O2 | [Artefacto_A1O2.sh](OE2/Artefacto_A1O2.sh) | Script para instalar y ejecutar Qwen 2.5 Instruct 14B con Ollama en Linux; incluye tres consultas y medición de rendimiento. | Completado · 100 %. |
+| A2O2 | [Artefacto_A2O2.md](OE2/Artefacto_A2O2.md) | Prompt V3 para comunicar la clasificación y las contribuciones SHAP mediante un informe narrativo. | Completado · 100 % · Pruebas y limitaciones documentadas. |
 | A3O2 | [Artefacto_A3O2](OE2/Artefacto_A3O2/) | Backend minimalista FastAPI que integra LR, SHAP y Qwen, con una interfaz visual preliminar. | Parcial · Implementado; requiere pruebas. |
 | A4O2 | Sin artefacto publicado. | Desarrollo de la interfaz de usuario e integración del módulo. | En desarrollo · Interfaz preliminar incluida en A3O2; desarrollo definitivo pendiente. |
 
